@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KasKeluarga — Anggaran Rumah Tangga November 2026</title>
+<meta name="description" content="KasKeluarga: perencana anggaran rumah tangga — catat pemasukan dan pengeluaran, pantau anggaran per kategori, tujuan menabung, dan tagihan yang akan jatuh tempo.">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/">
+      <span class="brand-mark">K</span>
+      <span class="brand-text">Kas<strong>Keluarga</strong></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Ringkasan</a>
+      <a href="#/catatan" data-nav="catatan">Catatan Uang</a>
+      <a href="#/tujuan" data-nav="tujuan">Tujuan &amp; Tagihan</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-dashboard" class="view"></section>
+  <section id="view-catatan" class="view"></section>
+  <section id="view-tujuan" class="view"></section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p><strong>KasKeluarga</strong> — buku kas digital keluarga di Pontianak. Semua data contoh bulan November 2026; perubahan tersimpan otomatis di peramban ini.</p>
+    <button id="reset-data" class="btn btn-ghost" type="button">Muat Ulang Data Contoh</button>
+  </div>
+</footer>
+</body>
+</html>
